@@ -2,19 +2,19 @@
   "domains": {
     "hallocheung.dpdns.org": {
       "expiry_date": "2027-06-16",
-      "days_remaining": 191,
+      "days_remaining": 184,
       "renew_before_days": 120,
       "status": "ok",
       "last_action": "permanent",
-      "checked_at": "2026-12-07T15:24:08+00:00"
+      "checked_at": "2026-12-14T20:55:15+00:00"
     },
     "hallocheung.qzz.io": {
       "expiry_date": "2027-06-16",
-      "days_remaining": 191,
+      "days_remaining": 184,
       "renew_before_days": 120,
       "status": "ok",
       "last_action": "permanent",
-      "checked_at": "2026-12-07T15:24:08+00:00"
+      "checked_at": "2026-12-14T20:55:15+00:00"
     }
   }
 }
